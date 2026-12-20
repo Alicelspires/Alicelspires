@@ -1,38 +1,43 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0:5E60CE,100:0E1C26&height=120&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5E60CE,100:0E1C26&height=120&section=header"/>
+
 <div align="center">
 
 # Alice Silva
 
 Estudante de Desenvolvimento Web e Multiplataformas com foco em interfaces acessíveis, modernas e intuitivas.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=22&duration=3500&pause=1000&color=C4B5FD&center=true&vCenter=true&width=700&lines=Crafting+modern+interfaces;Designing+accessible+experiences;Learning+something+new+everyday"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=20&duration=3500&pause=1000&color=C4B5FD&center=true&vCenter=true&width=600&lines=Crafting+modern+interfaces;Designing+accessible+experiences;Learning+something+new+everyday" alt="Typing SVG"/>
 
-<br>
-
-<img src="https://img.shields.io/badge/frontend%20focused-c4b5fd?style=for-the-badge&logo=react&logoColor=black">
-<img src="https://img.shields.io/badge/ui%2Fux%20lover-a78bfa?style=for-the-badge&logo=figma&logoColor=black">
-<img src="https://img.shields.io/badge/accessibility-important-7dd3fc?style=for-the-badge">
-
-</div>
 <br/>
 
+<img src="https://img.shields.io/badge/frontend%20focused-c4b5fd?style=for-the-badge&logo=react&logoColor=black" alt="Frontend Focused"/>
+<img src="https://img.shields.io/badge/ui%2Fux%20lover-a78bfa?style=for-the-badge&logo=figma&logoColor=black" alt="UI/UX Lover"/>
+<img src="https://img.shields.io/badge/accessibility-important-7dd3fc?style=for-the-badge" alt="Accessibility"/>
+
+<br/><br/>
+
 <p align="center">
-  <img width="30" align="center" src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Gmail" />
-  &nbsp;
-  <a href="mailto:alicelspires@gmail.com">alicelspires@gmail.com</a>
+  <a href="mailto:alicelspires@gmail.com">
+    <img width="20" align="center" src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Gmail"/>
+    &nbsp;alicelspires@gmail.com
+  </a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
-  <img width="30" align="center" src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" />
-  &nbsp;
-  <a href="https://linkedin.com/in/alice-silva-7596b92a3" target="_blank">alice-silva</a>
+  <a href="https://linkedin.com/in/alice-silva-7596b92a3" target="_blank">
+    <img width="20" align="center" src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn"/>
+    &nbsp;alice-silva
+  </a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
-  <img width="30" align="center" src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" />
-  &nbsp;
-  <a href="https://github.com/Alicelspires" target="_blank">@Alicelspires</a>
+  <a href="https://github.com/Alicelspires" target="_blank">
+    <img width="20" align="center" src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub"/>
+    &nbsp;@Alicelspires
+  </a>
 </p>
 
-<div align="left">
+</div>
 
-```css
+---
+
+```js
 const alice = {
   pronouns: "she/her",
   focus: ["frontend", "ui design", "accessibility"],
@@ -41,16 +46,16 @@ const alice = {
 }
 ```
 
-</div>
-
----
-
 <div align="center">
 
-| Main Tech Stack  | GitHub Stats | Roadmap |
-|:-----------:|:------------:|:-------------:|
-| <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,sass,java,mongodb,figma,git&theme=dark&perline=3" alt="Tech Stack"/> | <img height="170" src="https://github-readme-streak-stats.herokuapp.com?user=Alicelspires&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats"/> | [![roadmap.sh](https://roadmap.sh/card/wide/662d79ec33b0bd83e720bb7d?variant=dark&roadmaps=design-system%2Cfrontend-beginner%2Creact%2Cjavascript)](https://roadmap.sh) |
-  
+| Main Tech Stack | GitHub Stats |
+| :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,sass,java,mongodb,figma,git&theme=dark&perline=3" alt="Tech Stack"/> | <img height="170" src="https://github-readme-streak-stats.herokuapp.com?user=Alicelspires&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats"/> |
+
+<br/>
+
+[![roadmap.sh](https://roadmap.sh/card/wide/662d79ec33b0bd83e720bb7d?variant=dark&roadmaps=design-system%2Cfrontend-beginner%2Creact%2Cjavascript)](https://roadmap.sh)
+
 </div>
 
 ---
