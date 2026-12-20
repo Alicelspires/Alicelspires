@@ -48,13 +48,9 @@ const alice = {
 
 <div align="center">
 
-| Main Tech Stack | GitHub Stats |
-| :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,sass,java,mongodb,figma,git&theme=dark&perline=3" alt="Tech Stack"/> | <img height="170" src="https://github-readme-streak-stats.herokuapp.com?user=Alicelspires&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats"/> |
-
-<br/>
-
-[![roadmap.sh](https://roadmap.sh/card/wide/662d79ec33b0bd83e720bb7d?variant=dark&roadmaps=design-system%2Cfrontend-beginner%2Creact%2Cjavascript)](https://roadmap.sh)
+| Main Tech Stack  | GitHub Stats | Roadmap |
+|:-----------:|:------------:|:-------------:|
+| <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,sass,java,mongodb,figma,git&theme=dark&perline=3" alt="Tech Stack"/> | <img height="170" src="https://github-readme-streak-stats.herokuapp.com?user=Alicelspires&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats"/> | [![roadmap.sh](https://roadmap.sh/card/wide/662d79ec33b0bd83e720bb7d?variant=dark&roadmaps=design-system%2Cfrontend-beginner%2Creact%2Cjavascript)](https://roadmap.sh) |
 
 </div>
 
