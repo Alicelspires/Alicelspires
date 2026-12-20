@@ -15,6 +15,21 @@ Estudante de Desenvolvimento Web e Multiplataformas com foco em interfaces acess
 
 </div>
 <br/>
+
+<p align="center">
+  <img width="30" align="center" src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Gmail" />
+  &nbsp;
+  <a href="mailto:alicelspires@gmail.com">alicelspires@gmail.com</a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <img width="30" align="center" src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" />
+  &nbsp;
+  <a href="https://linkedin.com/in/alice-silva-7596b92a3" target="_blank">alice-silva</a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <img width="30" align="center" src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" />
+  &nbsp;
+  <a href="https://github.com/Alicelspires" target="_blank">@Alicelspires</a>
+</p>
+
 <div align="left">
 
 ```css
@@ -30,37 +45,15 @@ const alice = {
 
 ---
 
-### Tech Stack
+<div align="center">
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,sass,java,mongodb,figma,git&theme=dark"/>
-</p>
-
----
-
-### GitHub Stats
-
-<p align="center">
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com?user=Alicelspires&theme=tokyonight&hide_border=true"/>
-</p>
+| Main Tech Stack  | GitHub Stats |
+|:-----------:|:------------:|
+| <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,sass,java,mongodb,figma,git&theme=dark&perline=3" alt="Tech Stack"/> | <img height="170" src="https://github-readme-streak-stats.herokuapp.com?user=Alicelspires&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats"/> |
+  
+</div>
 
 ---
-
-### Contact
-
-<p align="center">
-<a href="mailto:alicelspires@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail&theme=dark"/>
-</a>
-
-<a href="https://linkedin.com/in/alice-silva-7596b92a3">
-<img src="https://skillicons.dev/icons?i=linkedin&theme=dark"/>
-</a>
-
-<a href="https://github.com/Alicelspires" target="_blank">
-<img src="https://skillicons.dev/icons?i=github&theme=dark" target="_blank">
-</a>
-</p>
 
 ### Skills sempre em aprimoramento:
 
@@ -68,22 +61,45 @@ const alice = {
 
 #### Frontend
 
-<img src="https://skills.syvixor.com/api/icons?i=html,css,js,ts,react,nextjs,tailwind,sass,expo,vite,vitest,materialui,electron,shadcnui&perline=6" />
+<img src="https://skills.syvixor.com/api/icons?i=html,css,js,ts,react,nextjs,tailwind,sass,expo,vite,vitest,materialui,electron,shadcnui&perline=9" />
 
 #### Backend & Banco de Dados
 
-<img src="https://skills.syvixor.com/api/icons?i=nodejs,express,java,kotlin,python,prisma,mysql,mongodb,supabase,postgresql,sqlite,jest,neon,sonarqube,thunderclient&perline=6" />
+<img src="https://skills.syvixor.com/api/icons?i=nodejs,express,java,kotlin,python,prisma,mysql,mongodb,supabase,postgresql,sqlite,jest,neon,sonarqube,thunderclient&perline=9" />
 
 #### Ferramentas & Outros
 
-<img src="https://skills.syvixor.com/api/icons?i=git,docker,githubactions,vercel,vscode,androidstudio,figma,notion,blender,arduino,inkscape,gimp,trello,microsoftoffice,hackerrank,leetcode,freecodecamp,mermaid&perline=6" />
+<img src="https://skills.syvixor.com/api/icons?i=git,docker,githubactions,vercel,vscode,androidstudio,figma,notion,blender,arduino,inkscape,gimp,trello,microsoftoffice,hackerrank,leetcode,freecodecamp,mermaid&perline=9" />
 
 </div>
 
 <br/>
 <br/>
 
+## Selected Projects
+
+### [Portfolio](https://github.com/Alicelspires/Portfolio) 
+*(Receving new updates)*
+**Next.js · Typescript · React · TailwindCSS · MongoDB**
+
+### [Design_Enginner_Study](https://github.com/Alicelspires/Design_Enginner_Study) 
+*(In Development)*
+**React · TypeScript · Vite · CSS**
+
+### [FinWiseAI](https://github.com/Alicelspires/FinWiseAI) 
+*(Backlog)*
+**Vite · React · TypeScript · TailwindCSS · IA Generativa**
+
+### [Inventory Application](https://github.com/Alicelspires/Inventory-Application)
+**Node.js · EJS · TailwindCSS · JavaScript · PostgreSQL**
+
+### [Mind](https://github.com/Alicelspires/Mind)
+**JavaScript · Java · React · Vite · CSS · SpringBoot**
+
+
 <div align="center">
+
+</br>
 
 > *"beautiful interfaces are built with empathy."*
 
